@@ -40,13 +40,20 @@ Choose one set of libraries, depending on the target platform and execute the fo
 For 64-bit (x64) build:
 
 <pre>
-./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp
+./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp gmp mpir
 </pre>
 
 For 32-bit (Win32) build:
 
 <pre>
-./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp
+./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp gmp mpir
+</pre>
+
+
+After choosing and installing one of the library sets, use the command below to integrate the installation with Visual Studio:
+
+<pre>
+./vcpkg integrate install
 </pre>
 
 **5. Build**
