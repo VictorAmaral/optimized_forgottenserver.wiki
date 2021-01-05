@@ -40,13 +40,13 @@ Choose one set of libraries, depending on the target platform and execute the fo
 For 64-bit (x64) build:
 
 <pre>
-./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmysql pugixml cryptopp mpir
+./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmysql pugixml cryptopp mpir zlib
 </pre>
 
 For 32-bit (Win32) build:
 
 <pre>
-./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit pugixml cryptopp mpir libmysql
+./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit pugixml cryptopp mpir libmysql zlib
 </pre>
 
 
