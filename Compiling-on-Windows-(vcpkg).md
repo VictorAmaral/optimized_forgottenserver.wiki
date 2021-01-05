@@ -15,7 +15,7 @@ To open Powershell navigate to your desired directory and choose Open PowerShell
 If you prefer cmd (command prompt) click on your Start windows button or just use the windows key on your keyboard and search for cmd then navigate to your desired directory using cd e.g. you want to have your vcpkg folder on root of your C drive:
 
 <pre>
-`cd C:\`
+cd C:\
 </pre>
 
 then you can safely proceed with configuring vcpkg
