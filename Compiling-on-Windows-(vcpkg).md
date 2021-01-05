@@ -1,4 +1,5 @@
 **1. Download/install the required software**
+
 To compile on Windows, you will need to download and install:
 
 * Git
@@ -6,6 +7,7 @@ To compile on Windows, you will need to download and install:
 * vcpkg (package manager)
 
 **2. Set up vcpkg**
+
 Make sure to follow full installation of vcpkg, per Official Quickstart execute the following in cmd or Powershell:
 
 To open Powershell navigate to your desired directory and choose Open PowerShell window here (shift + right click).
@@ -22,9 +24,11 @@ then you can safely proceed with configuring vcpkg
 `.\vcpkg integrate install`
 
 **3. Download the source code**
+
 `git clone --recursive https://github.com/otland/forgottenserver.git`
 
 **4. Install libraries**
+
 Choose one set of libraries, depending on the target platform and execute the following in Git Bash or Powershell:
 
 For 64-bit (x64) build:
@@ -34,6 +38,7 @@ For 32-bit (Win32) build:
 `./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp`
 
 **5. Build**
+
 **Open** vc14/theforgottenserver.vcxproj. This should launch Visual Studio.
 
 Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
