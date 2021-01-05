@@ -14,20 +14,24 @@ To open Powershell navigate to your desired directory and choose Open PowerShell
 
 If you prefer cmd (command prompt) click on your Start windows button or just use the windows key on your keyboard and search for cmd then navigate to your desired directory using cd e.g. you want to have your vcpkg folder on root of your C drive:
 
+<pre>
 `cd C:\`
+</pre>
 
 then you can safely proceed with configuring vcpkg
 
-`git clone https://github.com/Microsoft/vcpkg`
-`cd vcpkg`
-
-`.\bootstrap-vcpkg.bat`
-
-`.\vcpkg integrate install`
+<pre>
+git clone https://github.com/Microsoft/vcpkg
+cd vcpkg
+.\bootstrap-vcpkg.bat
+.\vcpkg integrate install
+</pre>
 
 **3. Download the source code**
 
-`git clone --recursive https://github.com/otland/forgottenserver.git`
+<pre>
+git clone --recursive https://github.com/otland/forgottenserver.git
+</pre>
 
 **4. Install libraries**
 
@@ -35,11 +39,15 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
 For 64-bit (x64) build:
 
-`./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp`
+<pre>
+./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp
+</pre>
 
 For 32-bit (Win32) build:
 
-`./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp`
+<pre>
+./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp
+</pre>
 
 **5. Build**
 
