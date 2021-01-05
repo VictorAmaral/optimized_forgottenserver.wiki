@@ -49,6 +49,9 @@ For 32-bit (Win32) build:
 ./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit pugixml cryptopp mpir libmysql zlib
 </pre>
 
+Now enter in this folder `vcpkg\installed\x64-windows\lib` and **copy **`zlib.lib` and **paste renaming it to** `zlib1.lib`
+
+_If 32-bit enter in x32-windows at the place x64-windows_
 
 After choosing and installing one of the library sets, use the command below to integrate the installation with Visual Studio:
 
