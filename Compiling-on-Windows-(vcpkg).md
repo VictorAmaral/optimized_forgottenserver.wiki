@@ -4,6 +4,7 @@ To compile on Windows, you will need to download and install:
 * Git
 * Visual Studio 2019 Community (compiler)
 * vcpkg (package manager)
+
 **2. Set up vcpkg**
 Make sure to follow full installation of vcpkg, per Official Quickstart execute the following in cmd or Powershell:
 
@@ -19,8 +20,10 @@ then you can safely proceed with configuring vcpkg
 `cd vcpkg`
 `.\bootstrap-vcpkg.ba`t
 `.\vcpkg integrate install`
+
 **3. Download the source code**
 `git clone --recursive https://github.com/otland/forgottenserver.git`
+
 **4. Install libraries**
 Choose one set of libraries, depending on the target platform and execute the following in Git Bash or Powershell:
 
