@@ -20,7 +20,9 @@ then you can safely proceed with configuring vcpkg
 
 `git clone https://github.com/Microsoft/vcpkg`
 `cd vcpkg`
-`.\bootstrap-vcpkg.ba`t
+
+`.\bootstrap-vcpkg.bat`
+
 `.\vcpkg integrate install`
 
 **3. Download the source code**
@@ -32,14 +34,16 @@ then you can safely proceed with configuring vcpkg
 Choose one set of libraries, depending on the target platform and execute the following in Git Bash or Powershell:
 
 For 64-bit (x64) build:
+
 `./vcpkg install --triplet x64-windows boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp`
 
 For 32-bit (Win32) build:
+
 `./vcpkg install boost-iostreams boost-asio boost-system boost-filesystem boost-variant boost-lockfree luajit libmariadb pugixml cryptopp`
 
 **5. Build**
 
-**Open** vc14/theforgottenserver.vcxproj. This should launch Visual Studio.
+**Open** `vc14/theforgottenserver.vcxproj`. This should launch Visual Studio.
 
 Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 
